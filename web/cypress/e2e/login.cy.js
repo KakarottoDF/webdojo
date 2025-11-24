@@ -1,6 +1,6 @@
 /*
 O describe serve para agrupar um conjunto de testes automatizados. Então abaixo estou agrupando um conjunto de testes de Login.
-Separo por vírgula e o () significa uma função depois faço um => que em seguida vem o início e final de chaves que é o copro dessa função que está sem parâmetro.
+Separado por vírgula e o () significa uma função depois faço um => que em seguida vem o início e final de chaves que é o corpo dessa função que está sem parâmetro.
 */
 /*
 O it é uma função que implementa um teste automatizado.
