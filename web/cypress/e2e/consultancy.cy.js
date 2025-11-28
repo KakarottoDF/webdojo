@@ -47,6 +47,29 @@ Porém eu posso simplesmente passar o elemento pai direto no contains que ele bu
                 .type('61 99294-4356')
                 .should('have.value', '(61) 99294-4356')
 
+            /*
+            O select seleciona algo dentro de uma caixa de seleção, e tem que colocar exatamente o valor do que você quer selecionar para dar certo.
+            */
+            //cy.get('#consultancyType').select('In Company')
+            /*
+            Eu também posso utilizar o value do elemento para selecionar o que quero, é só colocar o nome do value ao invés do texto.
+            Tmbém posso usar o valor do elemento Label do mesmo jeito
+            */
+            cy.get('#consultancyType').select('inCompany')
+
+            /*
+            Quando não tem o ID, uma outra forma é pegar o XPath para achar o elemento, por exemplo:
+            //label[text()="Tipo de Consultoria"]/..//select
+            Então só para fins didáticos você se posiciona lá no HTML com o XPath e cria o código em Cypress
+
+            O find é para encontrar o elemnto select no HTML
+            */
+
+            cy.contains('label', 'Tipo de Consultoria')
+              .parent()
+              .find('select')
+              .select('Individual')
+
         })
     }
 })
